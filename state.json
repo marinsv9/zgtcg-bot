@@ -1,5 +1,5 @@
 {
-  "_shopify_last": "2026-12-07T11:57:26.048815",
+  "_shopify_last": "2026-12-08T12:25:27.852278",
   "Svarog:33362": {
     "hit": false,
     "price": 50.0,
@@ -149,5 +149,83 @@
     "price": 249.0,
     "available": false,
     "title": "Pokémon TCG: Charizard Ultra-Premium Collection"
+  },
+  "Dabas:116539": {
+    "hit": false,
+    "price": 133.95,
+    "available": false,
+    "title": "Pokemon Charizard ex Super-Premium Collection"
+  },
+  "Dabas:76928": {
+    "hit": false,
+    "price": 89.95,
+    "available": false,
+    "title": "Pokemon Mega Evolution Lucario Elite Trainer Box"
+  },
+  "Dabas:26114": {
+    "hit": false,
+    "price": 129.95,
+    "available": false,
+    "title": "Pokemon Sword &amp; Shield Charizard Ultra Premium Collection"
+  },
+  "Dabas:21887": {
+    "hit": false,
+    "price": 149.95,
+    "available": false,
+    "title": "Pokemon 151 Ultra Premium Collection"
+  },
+  "Dabas:21602": {
+    "hit": false,
+    "price": 54.95,
+    "available": false,
+    "title": "Pokemon 151 Elite Trainer Box"
+  },
+  "Pullz:286570": {
+    "hit": false,
+    "price": 249.99,
+    "available": false,
+    "title": "Pokemon Prismatic Evolutions Super-Premium Collection"
+  },
+  "Pullz:285783": {
+    "hit": false,
+    "price": 86.99,
+    "available": true,
+    "title": "Pokemon Delta Reign Elite Trainer Box"
+  },
+  "Pullz:285786": {
+    "hit": false,
+    "price": 224.99,
+    "available": true,
+    "title": "Pokemon Delta Reign Booster Box"
+  },
+  "Pullz:281620": {
+    "hit": false,
+    "price": 154.99,
+    "available": true,
+    "title": "Pokemon Ascended Heroes Elite Trainer Box"
+  },
+  "Pullz:272413": {
+    "hit": false,
+    "price": 125.99,
+    "available": true,
+    "title": "Pokemon Storm Emeralda Booster Box"
+  },
+  "Pullz:269702": {
+    "hit": true,
+    "price": 40.99,
+    "available": true,
+    "title": "Pokemon CSV10C: Chasing Glory Together Booster Box- Slim"
+  },
+  "Pullz:279711": {
+    "hit": false,
+    "price": 380.99,
+    "available": true,
+    "title": "Pokemon Darkness Ablaze Booster Box"
+  },
+  "Pullz:279154": {
+    "hit": false,
+    "price": 57.99,
+    "available": true,
+    "title": "Pokemon GER 30th Celebration Booster Bundle"
   }
 }
