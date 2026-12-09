@@ -1,5 +1,5 @@
 {
-  "_shopify_last": "2026-12-08T12:25:27.852278",
+  "_shopify_last": "2026-12-09T23:21:10.027190",
   "Svarog:33362": {
     "hit": false,
     "price": 50.0,
@@ -234,10 +234,10 @@
     "available": true,
     "title": "Pokemon Kleavor VSTAR Premium Collection"
   },
-  "Pullz:288174": {
+  "Pullz:288173": {
     "hit": false,
-    "price": 140.0,
-    "available": false,
-    "title": "Pokemon Eternatus VMAX Premium Collection"
+    "price": 184.99,
+    "available": true,
+    "title": "Pokemon Darkness Ablaze Booster Box (18 Boosters)"
   }
 }
