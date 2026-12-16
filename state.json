@@ -1,5 +1,5 @@
 {
-  "_shopify_last": "2026-12-16T00:17:38.412123",
+  "_shopify_last": "2026-12-16T20:28:58.609018",
   "Svarog:33362": {
     "hit": false,
     "price": 50.0,
@@ -167,5 +167,71 @@
     "price": 184.99,
     "available": true,
     "title": "Pokemon Darkness Ablaze Booster Box (18 Boosters)"
+  },
+  "PokeBros:14312": {
+    "hit": false,
+    "price": 95.0,
+    "available": false,
+    "title": "Pokémon TCG: Ascended Heroes Booster Bundle"
+  },
+  "PokeBros:14212": {
+    "hit": false,
+    "price": 80.0,
+    "available": false,
+    "title": "Pokémon TCG: Phantasmal Flames Booster Bundle"
+  },
+  "PokeBros:13552": {
+    "hit": false,
+    "price": 49.0,
+    "available": false,
+    "title": "Pokémon TCG: Mega Venusaur ex Premium Collection"
+  },
+  "PokeBros:13389": {
+    "hit": false,
+    "price": 220.0,
+    "available": false,
+    "title": "Pokémon TCG: Mega Charizard X ex Ultra-Premium Collection"
+  },
+  "PokeBros:13271": {
+    "hit": false,
+    "price": 125.0,
+    "available": true,
+    "title": "Pokémon TCG: Charizard ex Super-Premium Collection"
+  },
+  "PokeBros:13267": {
+    "hit": false,
+    "price": 400.0,
+    "available": false,
+    "title": "Pokémon TCG: White Flare Booster Bundle Display (10x)"
+  },
+  "PokeBros:13263": {
+    "hit": false,
+    "price": 400.0,
+    "available": false,
+    "title": "Pokémon TCG: Black Bolt Booster Bundle Display (10x)"
+  },
+  "PokeBros:12555": {
+    "hit": false,
+    "price": 75.0,
+    "available": false,
+    "title": "Pokémon TCG: White Flare Booster Bundle"
+  },
+  "PokeBros:12548": {
+    "hit": false,
+    "price": 85.0,
+    "available": false,
+    "title": "Pokémon TCG: Black Bolt Booster Bundle"
+  },
+  "PokeBros:12039": {
+    "hit": false,
+    "price": 60.0,
+    "available": false,
+    "title": "Pokémon TCG: Prismatic Evolutions Booster Bundle"
+  },
+  "PokeBros:9074": {
+    "hit": false,
+    "price": 249.0,
+    "available": false,
+    "title": "Pokémon TCG: Charizard Ultra-Premium Collection"
   }
 }
