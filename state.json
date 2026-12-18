@@ -150,12 +150,6 @@
     "available": true,
     "title": "Pokemon CSV10C: Chasing Glory Together Booster Box- Slim"
   },
-  "Pullz:279711": {
-    "hit": false,
-    "price": 380.99,
-    "available": false,
-    "title": "Pokemon Darkness Ablaze Booster Box"
-  },
   "Pullz:279154": {
     "hit": false,
     "price": 57.99,
@@ -233,5 +227,11 @@
     "price": 249.0,
     "available": false,
     "title": "Pokémon TCG: Charizard Ultra-Premium Collection"
+  },
+  "PokeBros:18215": {
+    "hit": false,
+    "price": 55.0,
+    "available": false,
+    "title": "Pokémon TCG: Mega Lucario Z ex Premium Collection"
   }
 }
