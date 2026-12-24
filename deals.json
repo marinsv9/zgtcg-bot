@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:58:22.952342Z",
+  "updated": "2026-12-24T07:17:27.927843Z",
   "count": 1,
   "deals": [
     {
@@ -11,7 +11,7 @@
       "range": "",
       "margin": null,
       "priority": false,
-      "is_new": true
+      "is_new": false
     }
   ]
 }
