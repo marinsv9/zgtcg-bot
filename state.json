@@ -1,5 +1,5 @@
 {
-  "_shopify_last": "2026-12-30T08:24:14.619628",
+  "_shopify_last": "2026-12-31T10:31:06.717707",
   "Svarog:33362": {
     "hit": false,
     "price": 50.0,
@@ -545,12 +545,6 @@
     "price": 160.0,
     "available": false,
     "title": "Pokemon TCG Scarlet & Violet (SV1) Booster Box (36 packs)"
-  },
-  "Magic Omens:7992303878389:43629664436469": {
-    "hit": false,
-    "price": 105.0,
-    "available": false,
-    "title": "DragonBall Super Card Game Zenkai Series Set 02 B19 Booster Display (24 Packs)"
   },
   "PokePower:10330406748489:54978948268361": {
     "hit": false,
@@ -1211,5 +1205,11 @@
     "price": 40.99,
     "available": true,
     "title": "Pokemon CSV10C: Chasing Glory Together Booster Box- Slim"
+  },
+  "Magic Omens:16439047946572:68449750516044": {
+    "hit": false,
+    "price": 60.0,
+    "available": false,
+    "title": "Pokemon TCG: 30th Celebration - Ditto Premium Collection"
   }
 }
