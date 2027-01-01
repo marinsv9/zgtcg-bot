@@ -1,7 +1,29 @@
 {
-  "updated": "2027-01-01T04:06:54.914256Z",
-  "count": 1,
+  "updated": "2027-01-01T12:46:52.372849Z",
+  "count": 3,
   "deals": [
+    {
+      "shop": "PokePower",
+      "title": "Akrilna zaščita za Pokémon Elite Trainer Box",
+      "price": 14.99,
+      "url": "https://poke-power.eu/products/acrylic-display-case-for-pokemon-elite-trainer-box",
+      "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Akrilna%20za%C5%A1%C4%8Dita%20za%20Pok%C3%A9mon%20Elite%20Trainer%20Box",
+      "range": "",
+      "margin": null,
+      "priority": false,
+      "is_new": true
+    },
+    {
+      "shop": "PokePower",
+      "title": "Akrilna zaščita za Pokémon Booster Box",
+      "price": 14.99,
+      "url": "https://poke-power.eu/products/acrylic-display-case-for-pokemon-booster-box",
+      "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Akrilna%20za%C5%A1%C4%8Dita%20za%20Pok%C3%A9mon%20Booster%20Box",
+      "range": "",
+      "margin": null,
+      "priority": false,
+      "is_new": true
+    },
     {
       "shop": "Pullz",
       "title": "Pokemon CSV10C: Chasing Glory Together Booster Box- Slim",
