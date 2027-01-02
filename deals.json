@@ -1,17 +1,5 @@
 {
-  "updated": "2027-01-02T01:40:23.407116Z",
-  "count": 1,
-  "deals": [
-    {
-      "shop": "Pullz",
-      "title": "Pokemon CSV10C: Chasing Glory Together Booster Box- Slim",
-      "price": 40.99,
-      "url": "https://pullz.shop/shop/pokemon-csv10c-chasing-glory-together-booster-box-slim/",
-      "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CSV10C%3A%20Chasing%20Glory%20Together%20Booster%20Box-%20Slim",
-      "range": "",
-      "margin": null,
-      "priority": false,
-      "is_new": true
-    }
-  ]
+  "updated": "2027-01-02T08:32:10.098999Z",
+  "count": 0,
+  "deals": []
 }
